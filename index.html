@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>안양대 맛집 가이드</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=a61df1e8e1161c99af05a44752879b3b&libraries=services&autoload=false"></script>
+</head>
+<body>
+
+<div id="app">
+    <aside id="sidebar">
+        <header>
+            <h1>안양대 맛집 가이드</h1>
+            <p>만안구 명소 & 학생 추천 맛집</p>
+        </header>
+
+        <div class="filter-container">
+            <button class="filter-btn active" data-cate="전체">전체</button>
+            <button class="filter-btn" data-cate="식당">식당</button>
+            <button class="filter-btn" data-cate="카페">카페</button>
+            <button class="filter-btn" data-cate="술집">술집</button>
+        </div>
+
+        <div id="place-list"></div>
+
+        <div class="admin-section">
+            <h4>📍 새 맛집 등록</h4>
+            <input type="text" id="new-name" placeholder="가게 이름">
+            <div class="row">
+                <select id="new-cate">
+                    <option value="식당">식당</option>
+                    <option value="카페">카페</option>
+                    <option value="술집">술집</option>
+                </select>
+                <input type="number" id="new-rate" placeholder="별점(1-5)" min="1" max="5">
+            </div>
+            <input type="text" id="new-review" placeholder="한줄 리뷰">
+            <button id="add-btn">지도 중심 위치에 추가</button>
+        </div>
+    </aside>
+
+    <main id="map-wrapper">
+        <button id="loc-btn" class="loc-btn">🎯 내 위치</button>
+        <div id="map"></div>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
